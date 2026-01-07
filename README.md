@@ -544,7 +544,9 @@ flutter run
 ## 📷 Screenshots
 <img width="5760" height="3240" alt="pawsy_screenshot" src="https://github.com/user-attachments/assets/abe7ebb4-9a0a-432f-a020-4fa0d021d492" />
 
-## 📷 Live Preview
-https://github.com/user-attachments/assets/0e50c005-849f-4694-bdec-f41acb5210b0
+[//]: # (## 📷 Live Preview)
 
-Made with ❤️ for pets and their future families 🐾
+[//]: # (https://github.com/user-attachments/assets/0e50c005-849f-4694-bdec-f41acb5210b0)
+
+[//]: # ()
+[//]: # (Made with ❤️ for pets and their future families 🐾)
